@@ -29,7 +29,17 @@ Après merge, la branche source est **supprimée automatiquement**.
 
 ## Release PR
 
-À chaque push sur `develop`, un workflow maintient une PR ouverte `develop` → `main` (`Release: develop → main`). Elle n’est **jamais** auto-mergée : fusionner manuellement en merge commit, puis taguer.
+Une fois par semaine (cron vendredi ~09:00 Europe/Paris), le workflow `Release PR` ouvre ou rafraîchit une PR `develop` → `main` s’il y a des commits en avance. Elle n’est **jamais** auto-mergée : fusionner manuellement en merge commit, puis taguer.
+
+Déclenchement manuel (hors vendredi) :
+
+```bash
+gh workflow run "Release PR" --ref main
+```
+
+Ou via GitHub : **Actions → Release PR → Run workflow**.
+
+> Le cron GitHub ne s’exécute que depuis la branche par défaut (`main`). Tant que ce workflow n’est pas sur `main`, utiliser le déclenchement manuel.
 
 ## Pull requests
 

@@ -1,8 +1,9 @@
 name: Release PR
 
 on:
-  push:
-    branches: [develop]
+  schedule:
+    # Vendredi 08:00 UTC ≈ 09:00 Europe/Paris (hiver) / 10:00 (été)
+    - cron: "0 8 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -29,13 +30,14 @@ jobs:
 
           COMMITS="$(git log --oneline origin/main..origin/develop || true)"
           if [ -z "${COMMITS}" ]; then
-            COMMITS="_(aucun commit en avance sur main)_"
+            echo "develop is not ahead of main — skipping release PR."
+            exit 0
           fi
 
           BODY="$(cat <<EOF
           ## Release: \`develop\` → \`main\`
 
-          PR de release automatique. **Ne pas auto-merger.** Fusionner avec un **merge commit** (pas squash / rebase), puis taguer \`vX.Y.Z\` sur \`main\`, conformément à \`CONTRIBUTING.md\`.
+          PR de release hebdomadaire (cron vendredi, ou déclenchement manuel). **Ne pas auto-merger.** Fusionner avec un **merge commit** (pas squash / rebase), puis taguer \`vX.Y.Z\` sur \`main\`, conformément à \`CONTRIBUTING.md\`.
 
           ### Commits depuis \`main\`
 
