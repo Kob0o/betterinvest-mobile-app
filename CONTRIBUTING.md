@@ -29,9 +29,9 @@ Après merge, la branche source est **supprimée automatiquement**.
 
 ## Release PR
 
-Une fois par semaine (cron vendredi ~09:00 Europe/Paris), le workflow `Release PR` ouvre ou rafraîchit une PR `develop` → `main` s’il y a des commits en avance. Elle n’est **jamais** auto-mergée : fusionner manuellement en merge commit, puis taguer.
+Une fois par semaine (cron mercredi ~09:00 Europe/Paris), le workflow `Release PR` ouvre ou rafraîchit une PR `develop` → `main` s’il y a des commits en avance. Elle n’est **jamais** auto-mergée : fusionner manuellement en merge commit, puis taguer.
 
-Déclenchement manuel (hors vendredi) :
+Déclenchement manuel (hors mercredi) :
 
 ```bash
 gh workflow run "Release PR" --ref main

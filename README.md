@@ -85,7 +85,7 @@ Aligné sur [CONTRIBUTING.md](./CONTRIBUTING.md) :
 
 - Branches longues : `main` (production) et `develop` (intégration)
 - Travail : `feat/*` ou `fix/*` depuis `develop` (pas de préfixe `chore/` ; le type de commit `chore:` reste autorisé) → PR vers `develop` (squash merge)
-- Release : PR `develop` → `main` hebdomadaire (vendredi) ou manuelle — **merge commit**, puis tag `vX.Y.Z`
+- Release : PR `develop` → `main` hebdomadaire (mercredi) ou manuelle — **merge commit**, puis tag `vX.Y.Z`
 - Hotfix : `hotfix/*` depuis `main` → merge commit + tag, puis immédiatement une PR `main` → `develop` (merge commit)
 
 Commits et code en anglais (Conventional Commits). Documentation du dépôt en français.
