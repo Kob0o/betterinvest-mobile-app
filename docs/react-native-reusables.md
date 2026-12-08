@@ -66,4 +66,4 @@ npm start
 
 ## Tokens design
 
-Les valeurs de couleur actuelles sont neutres (socle Reusables). Le lot **FE-16** centralise et documente les tokens provisoires (clair / sombre, typo, espacements, rayons) sans figer une piste DA.
+Voir [design-tokens.md](./design-tokens.md) (**FE-16**) : `TEMPORARY_TOKENS` dans `src/lib/tokens.ts`, miroir `global.css`, preview `/tokens-preview`.

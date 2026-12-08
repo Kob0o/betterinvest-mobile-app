@@ -19,7 +19,8 @@ D’après les dépendances du dépôt :
 | [NativeWind](https://www.nativewind.dev/) | Styles utilitaires (Tailwind CSS pour React Native) |
 | [React Native Reusables](https://reactnativereusables.com/docs) | Base de composants UI (shadcn pour React Native) |
 
-Détail du branchement : [docs/react-native-reusables.md](./docs/react-native-reusables.md).
+Détail du branchement : [docs/react-native-reusables.md](./docs/react-native-reusables.md).  
+Tokens sémantiques (temporaires) : [docs/design-tokens.md](./docs/design-tokens.md).
 
 ## Prérequis
 
