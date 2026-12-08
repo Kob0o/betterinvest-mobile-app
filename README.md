@@ -17,8 +17,10 @@ D’après les dépendances du dépôt :
 | TypeScript | Typage |
 | [expo-router](https://docs.expo.dev/router/introduction/) | Navigation file-based (`src/app/`) |
 | [NativeWind](https://www.nativewind.dev/) | Styles utilitaires (Tailwind CSS pour React Native) |
+| [React Native Reusables](https://reactnativereusables.com/docs) | Base de composants UI (shadcn pour React Native) |
 
-React Native Reusables n’est **pas** présent dans ce dépôt pour le moment.
+Détail du branchement : [docs/react-native-reusables.md](./docs/react-native-reusables.md).  
+Tokens sémantiques (temporaires) : [docs/design-tokens.md](./docs/design-tokens.md).
 
 ## Prérequis
 
@@ -76,6 +78,8 @@ npm run build
 
 - `src/app/` — routes Expo Router
 - `src/components/` — composants UI
+- `src/components/ui/` — composants React Native Reusables
+- `src/lib/` — utilitaires (`cn`, thème)
 - `eas.json` — profils EAS `development`, `preview`, `production`
 - Identifiants : `com.betterinvest.app` (package Android et bundle id iOS)
 
