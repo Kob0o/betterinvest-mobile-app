@@ -2,8 +2,8 @@ name: Release PR
 
 on:
   schedule:
-    # Vendredi 08:00 UTC ≈ 09:00 Europe/Paris (hiver) / 10:00 (été)
-    - cron: "0 8 * * 5"
+    # Mercredi 08:00 UTC ≈ 09:00 Europe/Paris (hiver) / 10:00 (été)
+    - cron: "0 8 * * 3"
   workflow_dispatch:
 
 permissions:
@@ -37,7 +37,7 @@ jobs:
           BODY="$(cat <<EOF
           ## Release: \`develop\` → \`main\`
 
-          PR de release hebdomadaire (cron vendredi, ou déclenchement manuel). **Ne pas auto-merger.** Fusionner avec un **merge commit** (pas squash / rebase), puis taguer \`vX.Y.Z\` sur \`main\`, conformément à \`CONTRIBUTING.md\`.
+          PR de release hebdomadaire (cron mercredi, ou déclenchement manuel). **Ne pas auto-merger.** Fusionner avec un **merge commit** (pas squash / rebase), puis taguer \`vX.Y.Z\` sur \`main\`, conformément à \`CONTRIBUTING.md\`.
 
           ### Commits depuis \`main\`
 
