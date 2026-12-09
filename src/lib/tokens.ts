@@ -17,7 +17,11 @@
  */
 
 export const TEMPORARY_TOKENS = {
-  /** Semantic colors as HSL channels (no `hsl()` wrapper) for CSS variables. */
+  /**
+   * Semantic colors as HSL channels (no `hsl()` wrapper) for CSS variables.
+   * `gain` / `loss` / `neutral` (FE-25) are neutral placeholders on purpose:
+   * no green/red until the charter is chosen. GainLoss never relies on them alone.
+   */
   colorChannels: {
     light: {
       background: "0 0% 100%",
@@ -39,6 +43,9 @@ export const TEMPORARY_TOKENS = {
       border: "0 0% 90%",
       input: "0 0% 90%",
       ring: "0 0% 60%",
+      gain: "0 0% 9%",
+      loss: "0 0% 9%",
+      neutral: "0 0% 42%",
     },
     dark: {
       background: "0 0% 7%",
@@ -60,6 +67,9 @@ export const TEMPORARY_TOKENS = {
       border: "0 0% 18%",
       input: "0 0% 18%",
       ring: "0 0% 45%",
+      gain: "0 0% 96%",
+      loss: "0 0% 96%",
+      neutral: "0 0% 64%",
     },
   },
   /** Base corner radius (rem). Tailwind maps lg/md/sm from this. */
@@ -120,6 +130,9 @@ export const THEME = {
     border: hsl(light.border),
     input: hsl(light.input),
     ring: hsl(light.ring),
+    gain: hsl(light.gain),
+    loss: hsl(light.loss),
+    neutral: hsl(light.neutral),
     radius: TEMPORARY_TOKENS.radius,
   },
   dark: {
@@ -142,6 +155,9 @@ export const THEME = {
     border: hsl(dark.border),
     input: hsl(dark.input),
     ring: hsl(dark.ring),
+    gain: hsl(dark.gain),
+    loss: hsl(dark.loss),
+    neutral: hsl(dark.neutral),
     radius: TEMPORARY_TOKENS.radius,
   },
 } as const;

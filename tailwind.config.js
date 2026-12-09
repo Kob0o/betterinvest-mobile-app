@@ -13,6 +13,10 @@ module.exports = {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        gain: "hsl(var(--gain))",
+        loss: "hsl(var(--loss))",
+        // Object form merges with Tailwind's `neutral-*` palette instead of replacing it.
+        neutral: { DEFAULT: "hsl(var(--neutral))" },
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",

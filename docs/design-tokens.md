@@ -21,6 +21,10 @@ Les valeurs actuelles sont des **neutres de travail**, marquées `TEMPORARY` dan
 
 Pas de police Forager ni Area. L’échelle de texte utilise des `rem` pour suivre la taille système du téléphone.
 
+## Variations (gain / perte)
+
+`gain`, `loss` et `neutral` (**FE-25**, utilisés par `GainLoss`) ont des valeurs **neutres provisoires** : pas de vert de hausse ni de rouge de baisse tant que la charte n’est pas choisie. Le sens d’une variation ne repose jamais sur la couleur seule (signe + flèche + libellé d’accessibilité).
+
 ## Clair / sombre
 
 Les noms sémantiques couvrent les deux modes (`:root` et `.dark:root`).  

@@ -9,6 +9,16 @@ describe("TEMPORARY_TOKENS", () => {
     expect(TEMPORARY_TOKENS.typography.base).toBe("1rem");
   });
 
+  it("exposes gain, loss and neutral in both modes", () => {
+    for (const mode of ["light", "dark"] as const) {
+      const channels = TEMPORARY_TOKENS.colorChannels[mode];
+      expect(channels.gain).toBeTruthy();
+      expect(channels.loss).toBeTruthy();
+      expect(channels.neutral).toBeTruthy();
+      expect(THEME[mode].gain).toBe(`hsl(${channels.gain})`);
+    }
+  });
+
   it("builds THEME hsl values from the temporary channels", () => {
     expect(THEME.light.background).toBe(
       `hsl(${TEMPORARY_TOKENS.colorChannels.light.background})`,
